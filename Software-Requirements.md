@@ -18,6 +18,10 @@ More specifically, this system is designed to let researchers, healthcare profes
 #### 2.1 User Types
 ##### Researchers
 They are researchers working at Department of Family Medicine(DOFM). They need practise-relevant information for their research thus in need of data collection working together with healthcare professionals in care clinics. They will use this system to find the professional or any other researcher interested in the research.
+##### Healthcare Professionals
+They are doctors, nurses, physicians etc. working in university primary care clinics. They work with patients on daily bases but also some of them are doing research. They will use the system to get help from researchers or other healthcare professionals for their research. They will also be helping researchers for their evidence-based research.
+##### Residents
+They are people whom completed medical school and pursuing on a specialty program. They are doing researches in primary care clinics but they need to have healthcare professional or researchers to be able to pursue with their research.
 
 ## 3.Platform
 ## 4.Requirements
