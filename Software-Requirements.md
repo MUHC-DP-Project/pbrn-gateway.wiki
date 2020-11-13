@@ -24,6 +24,8 @@ They are doctors, nurses, physicians etc. working in university primary care cli
 They are people whom completed medical school and pursuing on a specialty program. They are doing researches in primary care clinics but they need to have healthcare professional or researchers assigned to pursue with their research.
 ##### Clinic Manager
 Person in charge of the clinic. Researches has to get approved by clinic manager in order to pursue. Clinic Manager will interact with the system to keep track of all the researches going on.
+##### Administrator
+Person in charge of every research posted is according to rules. Administrator can view all the researches and able to edit, delete them.
 <a name="platform"/>
 ## 3.Platform and Tools
 It will be a web application. Mostly used by users on their Laptop or Pc.
@@ -49,5 +51,6 @@ Testing
 #### 4.1 Functional Requirements
 #### 4.2 Non-Functional Requirements
 ## 5.Constraints
-
+* All Residents should have researcher or healthcare professional attached for their research.
+* Research should be approved by Clinic Manager in order to continue with next milestone.
 
