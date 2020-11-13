@@ -1,0 +1,27 @@
+##### Table of Contents  
+[1) Introduction](#introduction)  
+[2) Users](#users)  
+[3) Platform](#platform)  
+
+<a name="users"/>
+<a name="introduction"/>
+<a name="platform"/>
+
+## 1.Introduction
+#### 1.1 Purpose
+The purpose of this document is to present detailed explanation of McGill University Health Centre's facility to link researchers and health care professionals. It will explain the purpose and features of the project, who are the end-users, the platform and constraints under which system will operate.
+#### 1.2 Scope of Project
+This software system will be Linking Researchers and Healthcare Professionals System for a Department of Family Medicine(DOFM) at McGill University. It will be used to link researchers in DOFM with the healthcare professionals in 10 university primary care clinic. This system is designed to increase research activity of healthcare professionals as well as providing researchers more opportunity for practise based project.  System will also act as a tracking tool for the researches, making it easier to keep track of the progress. System will be used to keep track of all the research going on within each primary care clinic.
+
+More specifically, this system is designed to let researchers, healthcare professionals find easily other researchers and healthcare professionals they need for their research. Software will facilitate project progress between them easily by showing the project details and specified milestones. It will make easier for clinics to keep track of every ongoing research, allocate resources accordingly.
+## 2.User
+#### 2.1 User Types
+##### Researchers
+They are researchers working at Department of Family Medicine(DOFM). They need practise-relevant information for their research thus in need of data collection working together with healthcare professionals in care clinics. They will use this system to find the professional or any other researcher interested in the research.
+
+## 3.Platform
+## 4.Requirements
+#### 4.1 Functional Requirements
+#### 4.2 Non-Functional Requirements
+## 5.Constraints
+
