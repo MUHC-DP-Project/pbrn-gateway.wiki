@@ -1,5 +1,3 @@
-# Tech Stack
-
 REST API with Microservices architecture, as defined in System Architecture. 
 
 ## Microservices Tech Stack (backend)
