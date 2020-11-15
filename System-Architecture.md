@@ -1,5 +1,3 @@
-# System Architecture
-
 The project is following a microservices architecture, with five different services classified as follows:
 1. muhc-gateway : This is the main backend for our frontend that will route all the calls from our frontend to the appropriate microservice.
 2. muhc-projects: This is the backend for everything related to the research projects (team 2 will own this)
