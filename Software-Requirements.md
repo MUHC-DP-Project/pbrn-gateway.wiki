@@ -27,25 +27,11 @@ Person in charge of the clinic. Researches has to get approved by clinic manager
 ##### Administrator
 Person in charge of every research posted is according to rules. Administrator can view all the researches and able to edit, delete them.
 <a name="platform"/>
+
 ## 3.Platform and Tools
-It will be a web application. Mostly used by users on their Laptop or Pc.
+The target platform will be a web application. Mostly used by users on their laptop or PC.
 
-Backend
-* Node Js 12.9.0
-* Express
-* Typescript
-* TsLint
-
-Travis CI
-
-FrontEnd
-* React JS
-
-Testing
-* Cucumber
-* MochaJS
-* Nightwatchjs
-* Postman
+The tools are defined in [[Tech Stack]]
 
 ## 4.Requirements
 #### 4.1 Functional Requirements
