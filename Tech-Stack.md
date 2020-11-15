@@ -1,4 +1,4 @@
-REST API with Microservices architecture, as defined in System Architecture. 
+REST API with Microservices architecture, as defined in [[System Architecture]]
 
 ## Microservices Tech Stack (backend)
 * Programming Language : Typescript
