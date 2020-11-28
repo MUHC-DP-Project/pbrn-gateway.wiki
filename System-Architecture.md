@@ -5,4 +5,4 @@ The project is following a microservices architecture, with five different servi
 4. pbrn-auth: This is the shared backend for everything related to user authentication 
 5. pbrn-ui : This is our main shared frontend project.
 
-![Microservices Architecture](https://i.imgur.com/MoLgyBc.png)
+![Microservices Architecture](https://user-images.githubusercontent.com/1579701/100498449-99186180-3162-11eb-8333-da07b5d344aa.png)
